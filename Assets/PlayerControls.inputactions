@@ -9,7 +9,7 @@
                     "name": "Move",
                     "type": "Value",
                     "id": "415a6c96-093e-494e-9021-d74a6561e186",
-                    "expectedControlType": "Vector3",
+                    "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true

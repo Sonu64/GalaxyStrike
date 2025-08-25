@@ -21,6 +21,7 @@ public class PlayerMovement : MonoBehaviour
         transform.localPosition = new Vector3(0f, transform.localPosition.y+yOffSet, transform.localPosition.z+zOffSet);
     }
 
+    // Function created by Action Map
     public void OnMove(InputValue value) {
         movement = value.Get<Vector2>();
         Debug.Log(movement);
