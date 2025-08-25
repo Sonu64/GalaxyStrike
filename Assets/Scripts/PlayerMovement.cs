@@ -18,7 +18,7 @@ public class PlayerMovement : MonoBehaviour
         float zOffSet = -(movement.x * controlSpeed * Time.deltaTime);
         float yOffSet = movement.y * controlSpeed * Time.deltaTime;
         // Time.fixedDeltatime for Rigid Body attached components
-        transform.localPosition = new Vector3(0f, transform.localPosition.y+yOffSet, (transform.localPosition.z+zOffSet));
+        transform.localPosition = new Vector3(0f, transform.localPosition.y+yOffSet, transform.localPosition.z+zOffSet);
     }
 
     public void OnMove(InputValue value) {
